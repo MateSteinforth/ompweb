@@ -791,6 +791,9 @@ html:is(.theme-minimal-light, .theme-minimal) {
     & .session-item-row { min-height: 32px; }
   }
   & .chat-input-shell { --radius-card: 22px; }
+  /* Let sent messages grow with their content instead of scrolling inside a single line. */
+  & .chat-message-card[data-selection-scope="message"] { max-height: none !important; }
+  & .message-overflow-toggle { display: none; }
   & .markdown-body > :is(h1, h2, h3, h4) {
     font-weight: 550;
     letter-spacing: -0.01em;
